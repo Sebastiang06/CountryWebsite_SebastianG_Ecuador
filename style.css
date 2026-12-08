@@ -7,7 +7,7 @@ body{
 }
 
 nav{
-  background-color: rgba(253, 253, 16, 0.774);
+  background-color: rgb(253, 253, 16, 0.774);
   padding:5px;
   height: 25px;
 }
@@ -50,8 +50,18 @@ nav a:hover{
 
 #left{
   flex:1;
+  position: relative;
+  bottom: -10px;
 }
 
 #right{
   flex:2;
+}
+
+#footer{
+  position: relative;
+  bottom: -375px;
+  font-size: 15pt;
+  color:black;
+  align-items: center;
 }
