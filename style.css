@@ -46,6 +46,7 @@ nav a:hover{
 .main{
   font-size: 24pt;
   color:red;
+  
 }
 
 #left{
@@ -58,9 +59,23 @@ nav a:hover{
   flex:2;
 }
 
+#food1{
+  flex:1;
+  margin: 5px;
+  border: 3px solid black;
+  justify-content: center;  
+}
+
+#food2{
+  flex:1;
+  margin: 5px;
+  border: 3px solid black;
+  justify-content: center;
+}
+
 #footer{
   position: relative;
-  bottom: -375px;
+  bottom: -475px;
   font-size: 15pt;
   color:black;
   align-items: center;
