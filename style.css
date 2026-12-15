@@ -1,5 +1,5 @@
 body{
-  background-color: #949494
+  background-color: #f1d2a6;
 }
 
 .container{
@@ -67,6 +67,7 @@ nav a:hover{
   align-items: center;  
   flex-direction: column;
   text-align: center;
+  color: black;
 }
 
 #food2{
@@ -75,6 +76,7 @@ nav a:hover{
   align-items: center;
   flex-direction: column;
   text-align: center;
+  color: black;
 }
 
 #clothing1{
@@ -83,6 +85,7 @@ nav a:hover{
   align-items: center;  
   flex-direction: column;
   text-align: center;
+  color: black;
 }
 
 #clothing2{
@@ -91,6 +94,7 @@ nav a:hover{
   align-items: center;  
   flex-direction: column;
   text-align: center;
+  color: black;
 }
 
 #tradition1{
@@ -99,6 +103,7 @@ nav a:hover{
   align-items: center;  
   flex-direction: column;
   text-align: center;
+  color: black;
 }
 
 #tradition2{
@@ -107,6 +112,34 @@ nav a:hover{
   align-items: center;  
   flex-direction: column;
   text-align: center;
+  color: black;
+}
+
+#ta1{
+  margin: 5px;
+  border: 3px solid black;
+  align-items: center;  
+  flex-direction: column;
+  text-align: center;
+  color: black;
+}
+
+#ta2{
+  margin: 5px;
+  border: 3px solid black;
+  align-items: center;  
+  flex-direction: column;
+  text-align: center;
+  color: black;
+}
+
+#ta3{
+  margin: 5px;
+  border: 3px solid black;
+  align-items: center;  
+  flex-direction: column;
+  text-align: center;
+  color: black;
 }
 
 p a{
