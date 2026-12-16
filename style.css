@@ -43,6 +43,8 @@ nav a:hover{
   font-size: 23pt;
   align-items: center;
   justify-content: center;
+  position: relative;
+  bottom: -15px;
 }
 
 .main{
@@ -54,11 +56,19 @@ nav a:hover{
 #right{
   flex:2;
   position: relative;
-  bottom: -1px;
+  bottom: -25px;
 }
 
 #left{
   flex:1;
+  position: relative;
+  bottom: -30px;
+}
+
+#map{
+  position: relative;
+  left: 1350px;
+  bottom: -10px;
 }
 
 #food1{
@@ -148,7 +158,8 @@ p a{
 
 #footer{
   position: relative;
-  bottom: -475px;
+  left: 1650px;
+  bottom: -225px;
   font-size: 15pt;
   color:black;
   align-items: center;
