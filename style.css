@@ -10,6 +10,7 @@ nav{
   background-color: rgb(253, 253, 16, 0.774);
   padding:5px;
   height: 25px;
+  border: 3px solid rgb(70, 29, 29)
 }
 nav a{
   color:black;
@@ -45,6 +46,7 @@ nav a:hover{
   justify-content: center;
   position: relative;
   bottom: -15px;
+  border: 3px solid rgb(70, 29, 29);
 }
 
 .main{
@@ -65,6 +67,10 @@ nav a:hover{
   bottom: -30px;
 }
 
+#left img{
+  border: 3px solid black
+}
+
 #map{
   position: relative;
   left: 1300px;
@@ -75,6 +81,10 @@ nav a:hover{
   position:relative;
   right: 300px;
   bottom: -60px;
+}
+
+#images img{
+  border: 2px solid black;
 }
 
 #food1{
@@ -169,4 +179,6 @@ p a{
   font-size: 15pt;
   color:black;
   align-items: center;
+  background-color: blue;
+  width: 3000px;
 }
