@@ -67,8 +67,14 @@ nav a:hover{
 
 #map{
   position: relative;
-  left: 1350px;
-  bottom: -10px;
+  left: 1300px;
+  bottom: -70px;
+}
+
+#view{
+  position:relative;
+  right: 300px;
+  bottom: -60px;
 }
 
 #food1{
